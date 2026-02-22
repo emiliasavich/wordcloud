@@ -1,0 +1,8 @@
+Getting commands to set up folder and d3 module:
+https://chatgpt.com/share/699aec41-04d8-8007-a107-4bd18189e5d6
+
+Understand d3.scaleLinear()
+https://chatgpt.com/share/699af05c-33d8-8007-9148-c830ed35ce20
+
+Fixing text showing as attribute instead of as element value
+https://chatgpt.com/share/699af19f-1f8c-8007-8706-bd826eaff537
